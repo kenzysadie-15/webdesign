@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="utf_8">
+        <title> <strong> premier site web</strong></title>
+    </head>
+    <body>
+        <header>
+        <p> <em>Bienvenue sur mon site web</em></p>
+        <h1>presentation</h1>
+        </header>
+        <main>
+        <h2>qui suis je? </h2>
+        <p> ceci est mon tout premier site web realise le 22/09/25 qui a pour but de me presenter <br>.
+             Moi c'est KENZY Communicatrice ,
+             j'aide les entreprises a redorer leurs images pour ainsi mieux se positionner sur le marcher<br>.
+             mon site me permet donc ainsi de mieux vendre ma personne .</p> 
+        </main>
+        <a href="https://www.google.com"> lien vers google <br>
+        </a>
+        <a href="https://www.youtube.com"> lien vers youtube<br>
+        </a>
+        <a href="about.html"> about.html <br>
+        </a>
+        <img src="toundalia flyers.png" alt="mon flyers" width="300">
+        <nav>
+            <aside>
+        <ul>
+        <li>Acceuil,</li>
+        <li>a propos,</li>
+        <li>contact,</li>
+        </ul>
+            </aside>
+            <article>
+        <ol>
+        <li>francais,</li>
+        <li>anglais,</li>
+        <li>allemand</li>
+            </articles>
+        </ol>
+        <ol>
+            <ul>
+                <li> matieres</li>
+                <ul>
+                    <li> mathematiques </li>
+                    <ul> 
+                        <li>algebres</li> 
+                    </ul>
+                </ul>
+            </ul>
+        </ol>
+        </nav>
+        <p>je cree un tableau affichant mon emploi de temps de trois jours</p>
+        <section id="planning">
+            <h2><em>planning de la semaine</em></h2>
+        <table border="1">
+            <thead>
+            <tr>
+                <th>heure</th>
+                <th>lundi</th>
+                <th>mardi</th>
+                <th>mercredi</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>8h-10h</td>
+                <td>base de donnee</td>
+                <td rowspan="2">programmation web</td>
+                <td>calcul differenriel</td>
+            </tr>
+            <tr>
+                <td>10h-11h</td>
+                <td colspan="2">maths et java </td>
+                <td>architecture</td>
+            </tr>
+            <tr>
+                <td>11h-12h</td>
+                <td colspan="3">pause</td>
+            </tr>
+            <tr>
+                <td>12h-14h</td>
+                <td>anglais</td>
+                <td>geometrie</td>
+                <td>francais</td>
+            </tr>
+            </tbody>
+        </table>
+        </section>
+        <p> je cree un formulaire avec nom,email, Message</p><br>
+        <section id="contact">
+        <h2><strong>contact</strong></h2>
+        <form action="/submit" method="POST">
+            <label for="nom">Nom:</label>
+            <input type="texte"name ="nom"  id="nom"> <br>
+            <label for="email">email:</label>
+            <input type="email" id="email"name="email" placeholder="votre email"><br>
+            <label for="Message">Message</label>
+            <input type="texte"name="Message" placeholder="votre Message"><br>
+            <label for="password">password </label>
+            <input type="password" name="password" placeholder="password"> <br>
+            <input type="submit" value="envoyez"> <br>
+            <input type="reset" value="effacez"> <br>
+            <!-- value ne peut modifier , ne peut disparaitre  -->
+            </form>
+        </section>    
+        <p>j'apprends a mettre du son dans un fichier html </p>
+        <br>
+        <audio controls>
+            <source src="musique.mp3" type="audio/mp3"> 
+        </audio>
+        <video controls >
+            <source src="@serieetvfr All American VF S03E01.mp4" type="video/mp4">
+        </video> 
+            <!-- loop rejoue le media en boucle automatiquement apres la fin-->
+            <video src="@serieetvfr All American VF S03E01.mp4" width="400" control autoplay loop muted>
+        </video>
+        <p>j'utilise la balise <strong> strong </strong></p>
+        <p><em>la balise em met le texte en italic</em></p>
+        <p>la balise<u> u sert a souligner </u></p>
+        <blockquote> "cite un texte provenant d'une autre source "</blockquote>
+        <p><del> del barre un texte </del></p>
+         <p><ins> ins le souligne </ins></p>
+         <footer>
+        <p>&copy; kenzy sadie tous droits reserves 2025 mon site</p>
+         </footer>
+         <!-- <em></em> permet de mettre en italique ; <main> represente le contenu principal de la page; 
+            <footer> represente le pied de page (infos sur copyright,auteur,liens legaux ou contacts )-->
+     </body>
+</html>
